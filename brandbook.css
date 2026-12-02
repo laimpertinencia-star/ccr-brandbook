@@ -11,4 +11,23 @@
 .digital-grid figure:last-child{grid-column:span 5}
 @media(max-width:800px){.mosaic figure.large,.mosaic figure.side{grid-column:span 12}.mosaic figure.third{grid-column:span 6}.digital-grid figure:first-child,.digital-grid figure:last-child{grid-column:span 12}}
 @media(max-width:600px){.mosaic figure.large,.mosaic figure.side,.mosaic figure.third{grid-column:span 12}.digital-grid figure:first-child,.digital-grid figure:last-child{height:auto;aspect-ratio:3/2}.digital-grid figcaption{font-size:11px;left:9px;bottom:9px}.mosaic figcaption{font-size:11px;left:9px;bottom:9px}body[data-concept="sechenie"] .hero h1{font-size:clamp(54px,12vw,76px)}body[data-concept="tipografika"] .hero h1{font-size:clamp(43px,10vw,60px)}}
+/* A single twelve-column alignment governs headings and explanatory copy. */
+.section-head{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:20px;align-items:start}
+.section-head>div{grid-column:span 7;min-width:0}
+.section-head>p{grid-column:span 5;max-width:100%;margin:48px 0 0;min-width:0}
+.section-title{margin-top:27px}
+.intro h2{margin-top:27px}
+.motion-strip .assembled-mark{width:clamp(110px,17vw,160px);height:150px;flex:none;margin-right:8%;overflow:visible}
+.download-set{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.download-set .download{margin:0;white-space:normal}
+.download-set .download:focus-visible{outline:3px solid var(--accent2);outline-offset:3px}
+.assembled-mark .facet{transform-box:fill-box;transform-origin:center;animation-duration:5.5s;animation-timing-function:cubic-bezier(.22,.7,.25,1);animation-iteration-count:infinite}
+.assembled-mark .facet-one{animation-name:assemble-one}
+.assembled-mark .facet-two{animation-name:assemble-two}
+.assembled-mark .facet-three{animation-name:assemble-three}
+@keyframes assemble-one{0%,4%{transform:translate(-35px,-22px);opacity:0}30%,86%{transform:translate(0,0);opacity:1}100%{transform:translate(-35px,-22px);opacity:0}}
+@keyframes assemble-two{0%,16%{transform:translate(-35px,25px);opacity:0}42%,86%{transform:translate(0,0);opacity:1}100%{transform:translate(-35px,25px);opacity:0}}
+@keyframes assemble-three{0%,28%{transform:translate(35px,22px);opacity:0}54%,86%{transform:translate(0,0);opacity:1}100%{transform:translate(35px,22px);opacity:0}}
+@media(max-width:1199px){.section-head{display:block}.section-head>p{margin:27px 0 0;max-width:720px}.section-title{margin-top:25px}}
+@media(max-width:600px){.section-head>p{margin-top:25px}.motion-strip .assembled-mark{display:block;margin:25px auto 0}}
 .hero h1 span{display:inline}body[data-concept="sechenie"] .hero h1{font-size:clamp(70px,7.5vw,125px)}body[data-concept="tipografika"] .hero h1{font-size:clamp(60px,6.2vw,105px)}@media(max-width:600px){body[data-concept="sechenie"] .hero h1{font-size:clamp(54px,12vw,76px)}body[data-concept="tipografika"] .hero h1{font-size:clamp(43px,10vw,60px)}}
